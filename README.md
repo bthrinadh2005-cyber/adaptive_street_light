@@ -89,7 +89,7 @@ The Adaptive Street Light Control System demonstrates the application of embedde
 
 The following block diagram represents the overall architecture of the Adaptive Street Light Control System, showing the input devices, LPC2148 microcontroller, and output devices.
 
-![Adaptive Street Light Control System Block Diagram](project_images/block_diagram.png)
+![Adaptive Street Light Control Block Diagram](block_diagram/block_diagram.png)
 
 
 ## 12. Author
