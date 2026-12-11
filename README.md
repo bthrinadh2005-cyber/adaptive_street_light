@@ -85,7 +85,14 @@ The system supports different operating schedules according to seasonal requirem
 
 The Adaptive Street Light Control System demonstrates the application of embedded systems in intelligent lighting automation. By combining real-time scheduling with environmental illumination sensing, the system provides a flexible approach to reducing unnecessary power consumption and improving street lighting efficiency.
 
-## 11. Author
+## 11. System Block Diagram
+
+The following block diagram represents the overall architecture of the Adaptive Street Light Control System, showing the input devices, LPC2148 microcontroller, and output devices.
+
+![Adaptive Street Light Control System Block Diagram](project_images/block_diagram.png)
+
+
+## 12. Author
 
 **B. Thrinadh**
 
